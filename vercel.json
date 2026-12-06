@@ -1,0 +1,53 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/climate-ai-tips",
+      "destination": "/api/climate?action=ai-tips"
+    },
+    {
+      "source": "/api/climate-advisory",
+      "destination": "/api/climate?action=advisory"
+    },
+    {
+      "source": "/api/soil-card-ocr",
+      "destination": "/api/soil?action=ocr"
+    },
+    {
+      "source": "/api/soil-plan",
+      "destination": "/api/soil?action=plan"
+    },
+    {
+      "source": "/api/transcribe",
+      "destination": "/api/voice?action=transcribe"
+    },
+    {
+      "source": "/api/tts",
+      "destination": "/api/voice?action=tts"
+    },
+    {
+      "source": "/api/geocode",
+      "destination": "/api/location?action=geocode"
+    },
+    {
+      "source": "/api/reverse-geocode",
+      "destination": "/api/location?action=reverse-geocode"
+    },
+    {
+      "source": "/api/ip-location",
+      "destination": "/api/location?action=ip-location"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
