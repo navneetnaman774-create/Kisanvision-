@@ -1,0 +1,6 @@
+{
+  "name": "KisanVision",
+  "description": "AI Crop Doctor and Climate Advisor for early leaf disease diagnosis, organic low-cost treatments, smart irrigation, and multilingual voice guidance.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
